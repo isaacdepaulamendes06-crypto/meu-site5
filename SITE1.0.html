@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culinary creations</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="estilosites.css">
+    
+<body>
+      <header class="main-header">
+        <div class="container-">
+            <!-- Esquerda: Logo -->
+
+            <div class="logo"><img src="./img/LOGOOFICIAL.jpg" alt="LOGOTIPO DA EMPRESA" width="58px" ></div>
+
+            <!-- Centro: Busca -->
+            <div class="search-bar">
+                <input type="search" placeholder="Buscar...">
+            </div>
+
+            <!-- Direita: Menu e Controles Mobile -->
+            <nav class="main-nav">
+                <!-- Checkbox principal para abrir/fechar o menu mobile -->
+                <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                <label for="menu-toggle" class="hamburger">☰</label>
+
+                <ul class="menu-list">
+                    <li><a href="SITE1.0.html">Home</a></li>
+                    <li class="has-submenu">
+                        <!-- Checkbox do submenu para o acordeão mobile -->
+                        <input type="checkbox" id="submenu-toggle-1" class="submenu-toggle">
+                        <label for="submenu-toggle-1" class="submenu-label">Serviços</label>
+                        <!-- Link Desktop -->
+                        <a href="#servicos">Serviços ▼</a>
+                        <ul class="submenu">
+                            <li><a href="NOS.html">Sobre nós</a></li>
+                            <li><a href="NATAL.html">Mais visitados</a></li>
+                            <li><a href="CONTATO.html">Contato</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+        <!--HERO-->
+
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Cozinhe com as mãos, mas tempere com o coração.</h1>
+                <p>Receitas fáceis e deliciosas para transformar seu dia a dia na cozinha.</p>
+                <div class="cta-buttons">
+                    <a href="INSCREVA-SE.html" class="cta-button primary">Inscreva-se</a>
+                    <a href="SAIBA.html" class="cta-button secondary">Saiba Mais</a>
+                </div>
+            </div>
+            </section>
+
+        <!--MAIN-->
+        
+        <div class="container">
+            
+                <aside class="aside left-aside">
+                    <h3>Redes Sociais</h3>
+                    <ul class="social-icons">
+                        <li><a href="https://www.instagram.com/receitas?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="icon-link instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                        <li><a href="https://www.tiktok.com/@receitas?is_from_webapp=1&sender_device=pc" class="icon-link tiktok" aria-label="TikTok"><i class="fab fa-tiktok"></i></a></li>
+                        <li><a href="https://www.youtube.com/channel/UCr-FSSGzeh9Q9iuQWDhW_gQ" class="icon-link youtube" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
+                        <li><a href="https://www.facebook.com/Receitas" class="icon-link facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="https://www.linkedin.com/company/receitasemenus/?originalSubdomain=pt" class="icon-link linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                    </ul>
+                </aside>
+                <main class="main-content">
+                    <h2>Mais receitas</h2>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <img src="./img/NATAL.png" alt="Imagem da ceia de natal">
+                            <h4>Ceia de natal.</h4>
+                            <p class="subtitle">Mais informações aqui.</p>
+                            <a href="NATAL.html" class="card-button">Ver mais</a>
+                        </div>
+                        <div class="card">
+                            <img src="./img/ANO NOVO.png" alt="Imagem da ceia do ano novo">
+                            <h4>Ceia de ano novo.</h4>
+                            <p class="subtitle">Mais informações aqui.</p>
+                            <a href="ANO-NOVO.html" class="card-button">Ver mais</a>
+                        </div>
+                        <div class="card">
+                            <img src="./img/CARNAVAL.png" alt="Imagem das comidas de carnaval">
+                            <h4>Receitas de carnaval.</h4>
+                            <p class="subtitle">Mais informações aqui</p>
+                            <a href="CARNAVAL.html" class="card-button">Ver mais</a>
+                        </div>
+                        <div class="card">
+                            <img src="./img/PASCOA.png" alt="Imagem das comidas da páscoa">
+                            <h4>Receitas de páscoa.</h4>
+                            <p class="subtitle">Mais informações aqui</p>
+                            <a href="PASCOA.html" class="card-button">Ver mais</a>
+                        </div>
+                        <div class="card">
+                            <img src="./img/JUNINA.png" alt="Imagem das comidas de festa junina">
+                            <h4>Receitas de festas junina.</h4>
+                            <p class="subtitle">Mais informações aqui</p>
+                            <a href="JUNINA.html" class="card-button">Ver mais</a>
+                        </div>
+                        <div class="card">
+                            <img src="./img/HALLOWEEN.png" alt="Imagem das comidas de hallween">
+                            <h4>Receitas de halloween.</h4>
+                            <p class="subtitle">Mais informações aqui.</p>
+                            <a href="HALLOWEEN.html" class="card-button">Ver mais</a>
+                        </div>
+                    </div>
+                </main>
+               
+                <aside class="aside right-aside">
+                    <h3>Veja mais.</h3>
+                    <ul class="aux-links">
+                        <li><a href="EVENTOS.html" class="aux-button">Eventos</a></li>
+                        <li><a href="POSTS.html" class="aux-button">Posts recentes</a></li>
+                        <li><a href="AVALIAÇÔES.html" class="aux-button">Avaliações</a></li>
+                        <li><a href="MINIGALERIA.html" class="aux-button">Mini galeria</a></li>
+                        <li><a href="CONTATO.html" class="aux-button">Contato</a></li>
+                    </ul>
+                </aside>
+            </div>
+    
+            <!--FOOTER-->
+
+            <footer>
+            <div class="footer-container">
+
+            <div class="footer-col-1">
+                <div>
+                    <img src="./img/LOGOOFICIAL.jpg" alt="LOGOTIPO DA EMPRESA">
+                </div>
+                <p class="text-below-image">
+                    Onde o sabor acontece.
+                </p>
+            </div>
+
+            <div class="footer-col-2">
+                <h3>Links Úteis</h3>
+                <ul>
+                    <li><a href="NOS.html">Sobre Nós</a></li>
+                    <li><a href="CONTATO.html">Contato</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col-3">
+                <h3>Siga-nos</h3>
+                <div class="social--icons">
+                    <a href="https://www.instagram.com/receitas?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@receitas?is_from_webapp=1&sender_device=pc" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://www.youtube.com/channel/UCr-FSSGzeh9Q9iuQWDhW_gQ" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.facebook.com/Receitas" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.linkedin.com/company/receitasemenus/?originalSubdomain=pt" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col-4">
+                <h3>Informações de Contato</h3>
+                <p>
+                    Email:<a href="mailto:isaac.mendes01@fatec.sp.gov.br">isaac.mendes01@fatec.sp.gov.br</a>
+                    Telefone: (19) 98927-2480. <br>
+                    Aluno: Isaac de Paula mendes. <br>
+                    RA: 2760482522004. <br>
+                    © 2025 Mundo DIY. <br>
+                    Créditos: Imagens e logotipo foram geradas com IA para fins educativos.
+                </p>
+            </div>
+    </footer>
+
+   
+
+</body>
+</html>
